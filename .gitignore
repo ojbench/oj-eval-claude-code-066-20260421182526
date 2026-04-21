@@ -1,0 +1,5 @@
+CMakeFiles/
+CMakeCache.txt
+code
+test_any_ptr
+*.o
